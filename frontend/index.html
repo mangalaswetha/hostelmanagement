@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hostel / PG Management Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Hostel / PG Management Platform</h1>
+
+    <!-- Room Section -->
+    <div class="card">
+        <h2>Add Room</h2>
+        <input type="text" id="roomNumber" placeholder="Room Number">
+        <button onclick="addRoom()">Add Room</button>
+        <ul id="roomList"></ul>
+    </div>
+
+    <!-- Tenant Section -->
+    <div class="card">
+        <h2>Add Tenant</h2>
+        <input type="text" id="tenantName" placeholder="Tenant Name">
+        <input type="text" id="tenantRoom" placeholder="Room Number">
+        <button onclick="addTenant()">Add Tenant</button>
+        <ul id="tenantList"></ul>
+    </div>
+
+    <!-- Rent Section -->
+    <div class="card">
+        <h2>Rent Payment</h2>
+        <input type="text" id="rentTenant" placeholder="Tenant Name">
+        <input type="number" id="rentAmount" placeholder="Amount">
+        <button onclick="payRent()">Pay Rent</button>
+        <ul id="rentList"></ul>
+    </div>
+
+    <!-- Complaint Section -->
+    <div class="card">
+        <h2>Maintenance Complaint</h2>
+        <input type="text" id="complaintText" placeholder="Complaint">
+        <button onclick="addComplaint()">Add Complaint</button>
+        <ul id="complaintList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
